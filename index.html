@@ -1,0 +1,36 @@
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Plant Data System</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h2>Plant Data Sorting System</h2>
+            <h3>Login</h3>
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required>
+                </div>
+                <button type="submit">Login</button>
+                <p id="errorMsg"></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+<script src="jquery.js"></script>
+<script src="user.js"></script>
+<script src="main_login.js"></script>
